@@ -1,0 +1,6 @@
+export { AuthService } from './service'
+export { AuthService as Service } from './service'
+export { AuthModule } from './module'
+export { AuthModule as Module } from './module'
+export { HasRoleGuard } from './guard.has-roles'
+export { Auth, AUTH_KEY } from './decorators'

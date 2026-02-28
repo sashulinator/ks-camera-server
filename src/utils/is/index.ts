@@ -1,0 +1,8 @@
+export { isEmpty } from './empty'
+export { isInstanceOf } from './instance-of'
+export { isInteger } from './integer'
+export { isNull } from './null'
+export { isObject } from './object'
+export { isPromise } from './promise'
+export { isString } from './string'
+export { isUndefined } from './undefined'
